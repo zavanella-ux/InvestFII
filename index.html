@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InvestFII | Visão geral</title>
+<link rel="stylesheet" href="css/tailwind.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen lg:flex">
+<aside class="sidebar flex flex-col gap-6 p-4 lg:w-56 lg:shrink-0">
+<header class="flex items-center gap-3"><span class="logo">IF</span><div><strong class="text-xl">InvestFII</strong><small class="block">INVESTIMENTOS</small></div></header>
+<nav aria-label="Menu principal" class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-1">
+<a class="nav active" href="#visao" aria-current="page">▦ &nbsp; Visão geral</a><span class="nav">◇ &nbsp; Minha carteira</span><span class="nav">▤ &nbsp; Explorar FIIs</span><span class="nav">↔ &nbsp; Movimentações</span><span class="nav">＋ &nbsp; Novo investimento</span><span class="nav">↓ &nbsp; Resgates</span>
+</nav>
+<div class="panel profile flex items-center gap-3 lg:mt-auto"><span class="accent font-bold">G</span><div><strong>Investidor</strong><small class="block">Conta pessoal</small></div></div>
+</aside>
+<main id="visao" class="min-w-0 flex-1 p-4 sm:p-6 lg:p-8">
+<header class="flex flex-wrap items-start justify-between gap-3 mb-8"><div><h1 class="text-3xl font-bold">Visão geral</h1><p class="muted mt-2">Acompanhe o desempenho da sua carteira de investimentos.</p></div><span class="status">● Conta ativa</span></header>
+<section aria-label="Indicadores" class="grid grid-cols-1 gap-4 sm:grid-cols-3 mb-5">
+<article class="panel"><p class="muted">Patrimônio investido</p><p class="metric">R$ 48.720,50</p><small class="accent">+8,4% nos últimos 12 meses</small></article>
+<article class="panel"><p class="muted">Dividendos recebidos</p><p class="metric">R$ 684,20</p><small class="accent">+12,6% neste mês</small></article>
+<article class="panel"><p class="muted">Rendimento no mês</p><p class="metric">+R$ 1.248,90</p><small class="accent">+2,7% no período</small></article>
+</section>
+<section class="grid grid-cols-1 gap-4 xl:grid-cols-5 mb-5" aria-label="Gráficos da carteira">
+<article class="panel xl:col-span-3"><h2>Evolução do patrimônio</h2><p class="muted text-sm">Últimos seis meses</p>
+<svg class="w-full chart" viewBox="0 0 440 200" role="img" aria-label="Patrimônio em tendência de alta entre maio e outubro"><g class="gridlines"><path d="M15 35H425 M15 75H425 M15 115H425 M15 155H425"/></g><polyline class="trend" points="20,159 87,139 154,123 221,136 288,79 355,55 425,15"/><g class="dots"><circle cx="20" cy="159" r="4"/><circle cx="87" cy="139" r="4"/><circle cx="154" cy="123" r="4"/><circle cx="221" cy="136" r="4"/><circle cx="288" cy="79" r="4"/><circle cx="355" cy="55" r="4"/><circle cx="425" cy="15" r="4"/></g><g class="axis"><text x="15" y="190">Mai</text><text x="92" y="190">Jun</text><text x="170" y="190">Jul</text><text x="248" y="190">Ago</text><text x="326" y="190">Set</text><text x="407" y="190">Out</text></g></svg></article>
+<article class="panel xl:col-span-2"><h2>Distribuição da carteira</h2><div class="flex flex-wrap items-center justify-center gap-6 chart-area"><div class="donut" role="img" aria-label="Logística 42%, Papel 28%, Shoppings 18%, Outros 12%"><div><strong class="text-xl">100%</strong><small class="block">FIIs</small></div></div><ul class="legend flex flex-col gap-4"><li><i class="logistica"></i>Logística <strong>42%</strong></li><li><i class="papel"></i>Papel <strong>28%</strong></li><li><i class="shopping"></i>Shoppings <strong>18%</strong></li><li><i class="outros"></i>Outros <strong>12%</strong></li></ul></div></article>
+</section>
+<section class="panel" id="fundos"><header class="flex flex-wrap items-center justify-between gap-3 mb-4"><h2>Seus fundos</h2><a class="action" href="#fundos">Ver carteira</a></header><div class="overflow-x-auto"><table class="w-full text-left"><thead><tr><th scope="col">Fundo</th><th scope="col">Cotas</th><th scope="col">Preço atual</th><th scope="col">Rendimento</th><th scope="col">Ação</th></tr></thead><tbody>
+<tr><th scope="row">HGLG11 · Logística</th><td>32</td><td>R$ 162,40</td><td class="accent">+1,8%</td><td><details><summary class="action">Detalhes</summary><p>32 cotas de logística.</p></details></td></tr>
+<tr><th scope="row">KNCR11 · Recebíveis</th><td>45</td><td>R$ 104,18</td><td class="accent">+0,9%</td><td><details><summary class="action">Detalhes</summary><p>45 cotas de recebíveis.</p></details></td></tr>
+<tr><th scope="row">KNRI11 · Híbrido</th><td>28</td><td>R$ 159,90</td><td class="accent">+1,2%</td><td><details><summary class="action">Detalhes</summary><p>28 cotas de fundo híbrido.</p></details></td></tr>
+</tbody></table></div></section>
+<footer class="muted text-sm mt-4">Protótipo acadêmico · Dados ilustrativos · Apenas a tela Visão geral está disponível.</footer>
+</main></body></html>
